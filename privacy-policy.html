@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DivManager - Privacy Policy</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      color: #e4e4e7;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h1::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      background: #22c55e;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #22c55e;
+    }
+
+    .subtitle {
+      color: #a1a1aa;
+      margin-bottom: 32px;
+      font-size: 14px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #8b5cf6;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+
+    p, li {
+      color: #d4d4d8;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: rgba(139, 92, 246, 0.1);
+      border-left: 3px solid #8b5cf6;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      color: #e4e4e7;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13px;
+      color: #71717a;
+    }
+
+    a {
+      color: #8b5cf6;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>DivManager</h1>
+    <p class="subtitle">Privacy Policy — Last updated: February 2026</p>
+
+    <h2>Overview</h2>
+    <p>DivManager is a browser extension that allows you to hide unwanted elements on any website. Your privacy is important to us, and we've designed this extension with privacy in mind.</p>
+
+    <div class="highlight">
+      <p><strong>TL;DR:</strong> We don't collect, store, or transmit any of your personal data. Everything stays on your device.</p>
+    </div>
+
+    <h2>What Data We Store</h2>
+    <p>DivManager stores the following data locally using Chrome's built-in storage:</p>
+    <ul>
+      <li><strong>Hidden element selectors:</strong> CSS selectors identifying which elements you've chosen to hide</li>
+      <li><strong>Website hostnames:</strong> The domain names where you've hidden elements (e.g., "example.com")</li>
+      <li><strong>Element metadata:</strong> Type and label of hidden elements for display in the popup</li>
+    </ul>
+
+    <h2>Where Data Is Stored</h2>
+    <p>All data is stored using <code>chrome.storage.sync</code>, which means:</p>
+    <ul>
+      <li>Data is stored locally on your device</li>
+      <li>If you're signed into Chrome, data syncs across your browsers via your Google account</li>
+      <li>We have no access to this data — it never touches our servers</li>
+    </ul>
+
+    <h2>What We Don't Do</h2>
+    <ul>
+      <li>We don't collect personal information</li>
+      <li>We don't track your browsing history</li>
+      <li>We don't use analytics or tracking scripts</li>
+      <li>We don't sell or share any data</li>
+      <li>We don't communicate with external servers</li>
+    </ul>
+
+    <h2>Permissions Explained</h2>
+    <p>DivManager requires the following permissions:</p>
+    <ul>
+      <li><strong>storage:</strong> To save your hidden element preferences</li>
+      <li><strong>activeTab:</strong> To interact with the current tab when you click the extension</li>
+      <li><strong>host_permissions (all URLs):</strong> To apply your hidden elements on any website you visit</li>
+    </ul>
+
+    <h2>Data Deletion</h2>
+    <p>You can delete your data at any time by:</p>
+    <ul>
+      <li>Using the "Restore" buttons in the extension popup</li>
+      <li>Uninstalling the extension (removes all local data)</li>
+      <li>Clearing Chrome's extension storage in browser settings</li>
+    </ul>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we make changes to this privacy policy, we will update the "Last updated" date at the top of this page.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, please open an issue on our GitHub repository or contact us through the Chrome Web Store.</p>
+
+    <div class="footer">
+      <p>&copy; 2026 DivManager. This extension is open source and free to use.</p>
+    </div>
+  </div>
+</body>
+</html>
